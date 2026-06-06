@@ -1,0 +1,12 @@
+[package]
+name = "simple-backup"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", features = ["clock"] }
+serde = { version = "1", features = ["derive"] }
+sevenz-rust2 = { version = "0.21", features = ["compress"] }
+toml = "1.1.2"
+walkdir = "2"
